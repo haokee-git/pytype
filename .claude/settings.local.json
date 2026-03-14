@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rustup show:*)",
+      "Bash(where gcc:*)",
+      "Bash(dir \"C:\\\\Program Files \\(x86\\)\\\\mingw64\\\\bin\\\\libgcc*\")",
+      "Bash(cmd /c \"dir \"\"C:\\\\Program Files \\(x86\\)\\\\mingw64\\\\bin\\\\*.dll\"\" 2>&1\")",
+      "Bash(cmd /c \"dir \"\"C:\\\\Program Files \\(x86\\)\\\\mingw64\\\\bin\"\"\")",
+      "Bash(cmd /c \"dir /b \"\"C:\\\\Program Files \\(x86\\)\\\\mingw64\\\\bin\"\"\")"
+    ]
+  }
+}
